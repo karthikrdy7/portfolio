@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="B Karthik Reddy — Computer Science & Engineering student, developer and cloud enthusiast." />
+  <meta name="theme-color" content="#0B0F19" />
+  <title>B Karthik Reddy | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home">KARTHIK <span>REDDY</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch colour theme" title="Toggle theme">
+          <span class="theme-icon">☼</span>
+        </button>
+        <a class="button button-small" href="#contact">Contact Me <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <div class="availability"><span class="status-dot"></span> Welcome to my portfolio</div>
+        <p class="eyebrow">HELLO, I AM</p>
+        <h1>B Karthik <span class="gradient-text">Reddy</span></h1>
+        <h2>Computer Science &amp; Engineering Student</h2>
+        <p class="hero-description">I enjoy building practical software, exploring cloud technologies, and turning ideas into useful digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button" href="#projects">Explore My Work <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#contact">Contact Me</a>
+        </div>
+        <div class="hero-meta"><span>Based in India</span><span class="meta-divider"></span><span>Learning • Building • Growing</span></div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="profile-card">
+          <div class="profile-image-wrap">
+            <img src="avatar.png" alt="Portrait of B Karthik Reddy" class="profile-image">
+          </div>
+          <div class="profile-info">
+            <p class="profile-kicker">A LITTLE ABOUT ME</p>
+            <h3>B Karthik Reddy</h3>
+            <p>Learning <span>•</span> Building <span>•</span> Growing</p>
+            <a class="button resume-button" href="resume.pdf" download>↓ &nbsp; Download Resume</a>
+          </div>
+        </div>
+        <div class="float-tag tag-developer"><span class="tag-symbol">&lt;/&gt;</span> Developer</div>
+        <div class="float-tag tag-learning"><span class="tag-spark">✳</span> Always Learning</div>
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span class="gradient-text">Me</span></h2>
+        <p>A little context about who I am and what I enjoy doing.</p>
+      </div>
+      <article class="about-card reveal">
+        <div class="about-mark">“</div>
+        <div>
+          <h3>Curious by nature. Builder by choice.</h3>
+          <p>I’m a Computer Science student passionate about cloud technologies, networking, and software development. I enjoy building self-hosted solutions, remote-access systems, and automation projects using modern tools and open-source technologies. I’m a quick learner with strong problem-solving and technical troubleshooting abilities, and I’m always looking for opportunities to learn by building.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>My <span class="gradient-text">Skills</span></h2>
+        <p>Tools and technologies I use while learning and building.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><i class="devicon-java-plain colored"></i><h3>Java</h3></article>
+        <article class="skill-card reveal"><i class="devicon-python-plain colored"></i><h3>Python</h3></article>
+        <article class="skill-card reveal"><i class="devicon-amazonwebservices-plain-wordmark colored"></i><h3>Cloud Computing</h3></article>
+        <article class="skill-card reveal"><i class="devicon-docker-plain colored"></i><h3>Docker</h3></article>
+        <article class="skill-card reveal"><i class="devicon-postman-plain colored"></i><h3>Postman</h3></article>
+        <article class="skill-card reveal"><i class="devicon-javascript-plain colored"></i><h3>JavaScript</h3></article>
+        <article class="skill-card reveal"><i class="devicon-html5-plain colored"></i><h3>HTML &amp; CSS</h3></article>
+        <article class="skill-card reveal"><i class="devicon-github-original"></i><h3>Git &amp; GitHub</h3></article>
+      </div>
+      <p class="skills-note">Also exploring REST APIs, Linux, networking, and machine learning.</p>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">A FEW THINGS I’VE BUILT</p>
+        <h2>Featured <span class="gradient-text">Projects</span></h2>
+        <p>Learning through hands-on projects and practical problem solving.</p>
+      </div>
+
+
+<div class="projects-grid">
+
+  <!-- PROJECT 1: TIERWISE -->
+  <article class="project-card reveal">
+    <div class="project-art art-blue">
+      <div class="project-letter">T</div>
+      <span class="project-type">CLOUD • MACHINE LEARNING</span>
+    </div>
+
+    <div class="project-content">
+      <div class="project-topline">
+        <span>01 / FEATURED PROJECT</span>
+        <span class="project-arrow">↗</span>
+      </div>
+
+      <h3>TierWise</h3>
+      <p>
+        An ML-based cloud storage cost optimizer that analyses
+        file metadata and access patterns to recommend
+        cost-efficient storage tiers.
+      </p>
+
+      <div class="tech-list">
+        <span>Python</span>
+        <span>Scikit-learn</span>
+        <span>AWS S3</span>
+        <span>Docker</span>
+      </div>
+
+      <div class="project-actions">
+        <span class="project-btn coming-soon">Live Demo Soon</span>
+        <a href="https://github.com/karthikrdy7/TierWise"
+           class="project-btn github-btn"
+           target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+      </div>
+    </div>
+  </article>
+
+
+  <!-- PROJECT 2: PERSONAL CLOUD SERVER -->
+  <article class="project-card reveal">
+    <div class="project-art art-violet">
+      <div class="project-letter">P</div>
+      <span class="project-type">SELF-HOSTED • NETWORKING</span>
+    </div>
+
+    <div class="project-content">
+      <div class="project-topline">
+        <span>02 / PERSONAL PROJECT</span>
+        <span class="project-arrow">↗</span>
+      </div>
+
+      <h3>Personal Cloud Server</h3>
+      <p>
+        A self-hosted cloud backup and remote-access system
+        with secure device connectivity and automated
+        file synchronization.
+      </p>
+
+      <div class="tech-list">
+        <span>Syncthing</span>
+        <span>Tailscale</span>
+        <span>Termux</span>
+        <span>Android</span>
+      </div>
+
+      <div class="project-actions">
+        <span class="project-btn coming-soon">Live Demo Soon</span>
+        <a href="https://github.com/karthikrdy7/Personal-Cloud-Server.git"
+           class="project-btn github-btn"
+           target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+      </div>
+    </div>
+  </article>
+
+
+  <!-- PROJECT 3: VESTIGECART -->
+  <article class="project-card reveal">
+    <div class="project-art art-cyan">
+      <div class="project-letter">V</div>
+      <span class="project-type">WEB DEVELOPMENT</span>
+    </div>
+
+    <div class="project-content">
+      <div class="project-topline">
+        <span>03 / WEB PROJECT</span>
+        <span class="project-arrow">↗</span>
+      </div>
+
+      <h3>VestigeCart</h3>
+      <p>
+        A responsive inventory and billing interface for
+        tracking available stock, managing PV balances,
+        and generating itemized bills.
+      </p>
+
+      <div class="tech-list">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+      </div>
+
+      <div class="project-actions">
+        <a href="https://vestige-front.vercel.app/"
+           class="project-btn live-btn"
+           target="_blank" rel="noopener noreferrer">
+          Live Demo ↗
+        </a>
+
+        <a href="https://github.com/karthikrdy7/vestige-cart"
+           class="project-btn github-btn"
+           target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+      </div>
+    </div>
+  </article>
+
+</div>
+
+
+
+    <section class="section container contact-section" id="contact">
+      <div class="contact-card reveal">
+        <div class="contact-copy">
+          <p class="eyebrow">LET’S CONNECT</p>
+          <h2>Have an idea? <span>Let’s build it.</span></h2>
+          <p>I’m open to connecting, learning from others, and discussing interesting projects and opportunities.</p>
+        </div>
+        <div class="contact-links">
+          <a class="contact-row" href="mailto:karthikrdy78@gmail.com"><span class="contact-icon">✉</span><span><small>EMAIL</small><strong>karthikrdy78@gmail.com</strong></span><span class="contact-out">↗</span></a>
+          <a class="contact-row" href="https://github.com/karthikrdy7" target="_blank" rel="noopener noreferrer"><span class="contact-icon">⌘</span><span><small>GITHUB</small><strong>github.com/karthikrdy7</strong></span><span class="contact-out">↗</span></a>
+          <div class="contact-row"><span class="contact-icon">◎</span><span><small>WEBSITE</small><strong>Coming soon</strong></span><span class="contact-out">✳</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand footer-brand" href="#home">K<span>.</span></a><p>© 2026 B Karthik Reddy. All Rights Reserved.</p><a href="#top" class="back-top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
