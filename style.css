@@ -172,3 +172,42 @@ button { font: inherit; }
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+
+.project-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.project-btn {
+  flex: 1;
+  text-align: center;
+  padding: 10px 8px;
+  border-radius: 9px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  transition: 0.25s ease;
+}
+
+.live-btn {
+  background: linear-gradient(115deg, #4968D8, #7158E0);
+  color: white;
+}
+
+.github-btn {
+  background: var(--card-2);
+  border: 1px solid var(--border);
+  color: var(--heading);
+}
+
+.coming-soon {
+  background: var(--card-2);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  cursor: default;
+}
+
+.project-btn:not(.coming-soon):hover {
+  transform: translateY(-3px);
+}
