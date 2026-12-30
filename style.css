@@ -211,3 +211,182 @@ button { font: inherit; }
 .project-btn:not(.coming-soon):hover {
   transform: translateY(-3px);
 }
+
+
+
+/* =================================
+   RESPONSIVE DESIGN IMPROVEMENTS
+================================= */
+
+/* Large desktop */
+@media (min-width: 1441px) {
+  .container {
+    max-width: 1200px;
+  }
+
+  .hero {
+    min-height: 760px;
+  }
+
+  .section {
+    padding-top: 130px;
+  }
+}
+
+/* Laptop and smaller desktop */
+@media (min-width: 901px) and (max-width: 1200px) {
+  .container {
+    width: calc(100% - 64px);
+  }
+
+  .hero {
+    gap: 25px;
+  }
+
+  .projects-grid {
+    gap: 14px;
+  }
+}
+
+/* Tablets and iPads */
+@media (min-width: 601px) and (max-width: 900px) {
+  .container {
+    width: calc(100% - 48px);
+  }
+
+  .hero {
+    grid-template-columns: 1fr 0.85fr;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.8rem, 6vw, 3.8rem);
+  }
+
+  .hero-visual {
+    min-height: 400px;
+  }
+
+  .profile-card {
+    width: 90%;
+  }
+
+  .profile-image-wrap {
+    height: 260px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .project-card:last-child {
+    grid-column: auto;
+    max-width: none;
+  }
+
+  .contact-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 600px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 55px;
+  }
+
+  .hero-copy {
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.7rem, 11vw, 3.8rem);
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    min-height: 420px;
+  }
+
+  .section {
+    padding-top: 75px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card:last-child {
+    grid-column: auto;
+    max-width: none;
+  }
+
+  .contact-card {
+    grid-template-columns: 1fr;
+    padding: 25px 18px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    padding: 22px 0;
+  }
+}
+
+/* Small mobile phones */
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+
+  .project-actions {
+    gap: 7px;
+  }
+
+  .project-btn {
+    font-size: 0.68rem;
+    padding: 10px 5px;
+  }
+
+  .float-tag {
+    font-size: 0.68rem;
+    padding: 9px 11px;
+  }
+}
+
+/* Prevent horizontal overflow */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
